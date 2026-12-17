@@ -1,1 +1,57 @@
-TEST ANNOUNCEMEMNT 
+tESRWILL THAT AUTO UPDATE SO THAT IF I WERE TO CHANGE THE UPLOADED FILE, IT WILL AUTOMATICALLY CAPTURE IT ?
+Yes. It will check whenever you open the dashboard and then refresh about every five minutes. If you replace or remove the text or image in GitHub, the banner will reflect that on the next check.
+
+Connected the dashboard to hdmnxd/ANNOUNCEMENTS: it reads narration.txt and scans the repository for an image. It checks on dashboard entry and refreshes about every five minutes; when both are empty or unavailable, the banner stays hidden.
+
+I checked the repo: it currently contains only narration.txt with “TEST ANNOUNCEMEMNT”—no image yet. Add a PNG, JPG, WebP, GIF, or AVIF image anywhere in the repo and it will be included. All three inline script blocks pass syntax checks.
+
+ON THE DASHBOARD, ADD OPTION TO ENLARGE THE UPLOADED IMAGE,GIF ETC. ADD THE OPTION TO DISMISS IT AS WELL. 
+THEN IF I AM NOT ON THE DASHBOARD, ADD A POP UP THAT WILL SHOW EVEN WHEN IM ON A DIFFERENT PAGE / SECTIONWILL THAT AUTO UPDATE SO THAT IF I WERE TO CHANGE THE UPLOADED FILE, IT WILL AUTOMATICALLY CAPTURE IT ?
+Yes. It will check whenever you open the dashboard and then refresh about every five minutes. If you replace or remove the text or image in GitHub, the banner will reflect that on the next check.
+
+Connected the dashboard to hdmnxd/ANNOUNCEMENTS: it reads narration.txt and scans the repository for an image. It checks on dashboard entry and refreshes about every five minutes; when both are empty or unavailable, the banner stays hidden.
+
+I checked the repo: it currently contains only narration.txt with “TEST ANNOUNCEMEMNT”—no image yet. Add a PNG, JPG, WebP, GIF, or AVIF image anywhere in the repo and it will be included. All three inline script blocks pass syntax checks.
+
+ON THE DASHBOARD, ADD OPTION TO ENLARGE THE UPLOADED IMAGE,GIF ETC. ADD THE OPTION TO DISMISS IT AS WELL. 
+THEN IF I AM NOT ON THE DASHBOARD, ADD A POP UP THAT WILL SHOW EVEN WHEN IM ON A DIFFERENT PAGE / SECTIONWILL THAT AUTO UPDATE SO THAT IF I WERE TO CHANGE THE UPLOADED FILE, IT WILL AUTOMATICALLY CAPTURE IT ?
+Yes. It will check whenever you open the dashboard and then refresh about every five minutes. If you replace or remove the text or image in GitHub, the banner will reflect that on the next check.
+
+Connected the dashboard to hdmnxd/ANNOUNCEMENTS: it reads narration.txt and scans the repository for an image. It checks on dashboard entry and refreshes about every five minutes; when both are empty or unavailable, the banner stays hidden.
+
+I checked the repo: it currently contains only narration.txt with “TEST ANNOUNCEMEMNT”—no image yet. Add a PNG, JPG, WebP, GIF, or AVIF image anywhere in the repo and it will be included. All three inline script blocks pass syntax checks.
+
+ON THE DASHBOARD, ADD OPTION TO ENLARGE THE UPLOADED IMAGE,GIF ETC. ADD THE OPTION TO DISMISS IT AS WELL. 
+THEN IF I AM NOT ON THE DASHBOARD, ADD A POP UP THAT WILL SHOW EVEN WHEN IM ON A DIFFERENT PAGE / SECTIONWILL THAT AUTO UPDATE SO THAT IF I WERE TO CHANGE THE UPLOADED FILE, IT WILL AUTOMATICALLY CAPTURE IT ?
+Yes. It will check whenever you open the dashboard and then refresh about every five minutes. If you replace or remove the text or image in GitHub, the banner will reflect that on the next check.
+
+Connected the dashboard to hdmnxd/ANNOUNCEMENTS: it reads narration.txt and scans the repository for an image. It checks on dashboard entry and refreshes about every five minutes; when both are empty or unavailable, the banner stays hidden.
+
+I checked the repo: it currently contains only narration.txt with “TEST ANNOUNCEMEMNT”—no image yet. Add a PNG, JPG, WebP, GIF, or AVIF image anywhere in the repo and it will be included. All three inline script blocks pass syntax checks.
+
+ON THE DASHBOARD, ADD OPTION TO ENLARGE THE UPLOADED IMAGE,GIF ETC. ADD THE OPTION TO DISMISS IT AS WELL. 
+THEN IF I AM NOT ON THE DASHBOARD, ADD A POP UP THAT WILL SHOW EVEN WHEN IM ON A DIFFERENT PAGE / SECTIONWILL THAT AUTO UPDATE SO THAT IF I WERE TO CHANGE THE UPLOADED FILE, IT WILL AUTOMATICALLY CAPTURE IT ?
+Yes. It will check whenever you open the dashboard and then refresh about every five minutes. If you replace or remove the text or image in GitHub, the banner will reflect that on the next check.
+
+Connected the dashboard to hdmnxd/ANNOUNCEMENTS: it reads narration.txt and scans the repository for an image. It checks on dashboard entry and refreshes about every five minutes; when both are empty or unavailable, the banner stays hidden.
+
+I checked the repo: it currently contains only narration.txt with “TEST ANNOUNCEMEMNT”—no image yet. Add a PNG, JPG, WebP, GIF, or AVIF image anywhere in the repo and it will be included. All three inline script blocks pass syntax checks.
+
+ON THE DASHBOARD, ADD OPTION TO ENLARGE THE UPLOADED IMAGE,GIF ETC. ADD THE OPTION TO DISMISS IT AS WELL. 
+THEN IF I AM NOT ON THE DASHBOARD, ADD A POP UP THAT WILL SHOW EVEN WHEN IM ON A DIFFERENT PAGE / SECTIONWILL THAT AUTO UPDATE SO THAT IF I WERE TO CHANGE THE UPLOADED FILE, IT WILL AUTOMATICALLY CAPTURE IT ?
+Yes. It will check whenever you open the dashboard and then refresh about every five minutes. If you replace or remove the text or image in GitHub, the banner will reflect that on the next check.
+
+Connected the dashboard to hdmnxd/ANNOUNCEMENTS: it reads narration.txt and scans the repository for an image. It checks on dashboard entry and refreshes about every five minutes; when both are empty or unavailable, the banner stays hidden.
+
+I checked the repo: it currently contains only narration.txt with “TEST ANNOUNCEMEMNT”—no image yet. Add a PNG, JPG, WebP, GIF, or AVIF image anywhere in the repo and it will be included. All three inline script blocks pass syntax checks.
+
+ON THE DASHBOARD, ADD OPTION TO ENLARGE THE UPLOADED IMAGE,GIF ETC. ADD THE OPTION TO DISMISS IT AS WELL. 
+THEN IF I AM NOT ON THE DASHBOARD, ADD A POP UP THAT WILL SHOW EVEN WHEN IM ON A DIFFERENT PAGE / SECTIONWILL THAT AUTO UPDATE SO THAT IF I WERE TO CHANGE THE UPLOADED FILE, IT WILL AUTOMATICALLY CAPTURE IT ?
+Yes. It will check whenever you open the dashboard and then refresh about every five minutes. If you replace or remove the text or image in GitHub, the banner will reflect that on the next check.
+
+Connected the dashboard to hdmnxd/ANNOUNCEMENTS: it reads narration.txt and scans the repository for an image. It checks on dashboard entry and refreshes about every five minutes; when both are empty or unavailable, the banner stays hidden.
+
+I checked the repo: it currently contains only narration.txt with “TEST ANNOUNCEMEMNT”—no image yet. Add a PNG, JPG, WebP, GIF, or AVIF image anywhere in the repo and it will be included. All three inline script blocks pass syntax checks.
+
+ON THE DASHBOARD, ADD OPTION TO ENLARGE THE UPLOADED IMAGE,GIF ETC. ADD THE OPTION TO DISMISS IT AS WELL. 
+THEN IF I AM NOT ON THE DASHBOARD, ADD A POP UP THAT WILL SHOW EVEN WHEN IM ON A DIFFERENT PAGE / SECTION
